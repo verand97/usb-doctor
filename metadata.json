@@ -1,0 +1,6 @@
+{
+  "name": "USB Doctor",
+  "description": "Platform diagnostik dan perbaikan media penyimpanan modern yang terintegrasi dengan simulasi Desktop Agent Windows untuk analisis kesehatan, benchmark, uji kapasitas palsu, dan AI Diagnosis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
